@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: SMB ERP Reliability Toolkit
+message: >-
+  If you use this toolkit, or adapt any of its tools, please
+  cite it as below.
+type: dataset
+abstract: >-
+  A free set of ten tools that help a small or mid-sized
+  manufacturer or distributor get an SAP Business One
+  implementation live on scope and keep it working. It covers
+  readiness, gap decisions, master data, interfaces, testing,
+  cutover, and the first 90 days after go-live.
+authors:
+  - family-names: Mwavaga
+    given-names: Pascale Khayeri
+    # Add your ORCID here once you have one — see the setup notes.
+    # orcid: 'https://orcid.org/0000-0000-0000-0000'
+version: '1.0'
+date-released: '2026-12-08'
+license: CC-BY-4.0
+keywords:
+  - ERP implementation
+  - SAP Business One
+  - small and mid-sized manufacturers
+  - supply chain
+  - master data
+  - go-live readiness
+  - cutover
+  - user acceptance testing
