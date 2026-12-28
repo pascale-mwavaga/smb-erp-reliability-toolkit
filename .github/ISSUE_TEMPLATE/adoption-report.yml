@@ -1,0 +1,108 @@
+name: Adoption report
+description: Tell the author how you used the toolkit on a real project.
+title: "[Adoption] "
+labels: ["adoption"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting back. The toolkit improves only when the teams who
+        use it say what happened.
+
+        Nothing here is required except the last question. Answer what you can.
+
+  - type: dropdown
+    id: organization-type
+    attributes:
+      label: Type of organization
+      options:
+        - SMB manufacturer or distributor
+        - SAP partner
+        - Independent consultant
+        - MEP center
+        - University or research
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: attribution
+    attributes:
+      label: May the author name your organization?
+      description: Adoption is logged either way. Anonymous is completely fine.
+      options:
+        - Keep my organization anonymous
+        - You may name my organization
+    validations:
+      required: true
+
+  - type: input
+    id: organization-name
+    attributes:
+      label: Organization name
+      description: Only if you chose to be named above. Leave blank otherwise.
+
+  - type: checkboxes
+    id: tools-used
+    attributes:
+      label: Which tools did you use?
+      options:
+        - label: Tool 1 — Go-live readiness scorecard
+        - label: Tool 2 — Gap register and build/buy/configure decision
+        - label: Tool 3 — Master-data cleansing template
+        - label: Tool 4 — ERP-to-MES/WMS/CMMS interface control sheet
+        - label: Tool 5 — Supply-chain UAT scenario library
+        - label: Tool 6 — Go-live cutover gates and opening-balance checklist
+        - label: Tool 7 — Post-go-live stabilization dashboard
+        - label: Tool 8 — What-broke log and build retrospective
+        - label: Tool 9 — Rescue baseline for a stalled implementation
+        - label: Tool 10 — Version-upgrade impact checklist
+
+  - type: dropdown
+    id: project-size
+    attributes:
+      label: Project size
+      options:
+        - Under 50 employees
+        - 50 to 150 employees
+        - 150 to 500 employees
+        - Over 500 employees
+        - Not applicable
+
+  - type: input
+    id: erp
+    attributes:
+      label: Which ERP?
+      description: The toolkit assumes SAP Business One, but most tools travel.
+      placeholder: SAP Business One
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where was the project when you used it?
+      options:
+        - Before go-live
+        - During cutover
+        - After go-live
+        - A rescue of a stalled implementation
+        - A version upgrade
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: One result, or one problem
+      description: >-
+        The single most useful thing you can write here. A result the tool helped
+        produce, or a place where it did not work. Both are worth the same to the
+        next team.
+      placeholder: >-
+        e.g. "We ran Tool 1 at week 6, scored 14 of 24 with two critical items at
+        zero, and moved the date by three weeks rather than going live short."
+    validations:
+      required: true
+
+  - type: textarea
+    id: changes
+    attributes:
+      label: What would you change about the tool?
+      description: Anything you adapted, dropped, or wished was there.
