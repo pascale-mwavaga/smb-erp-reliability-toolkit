@@ -1,0 +1,51 @@
+name: Suggestion or correction
+description: Something is wrong, missing, or could be clearer in a tool.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Which tool does this concern?
+      options:
+        - Tool 1 — Go-live readiness scorecard
+        - Tool 2 — Gap register and build/buy/configure decision
+        - Tool 3 — Master-data cleansing template
+        - Tool 4 — ERP-to-MES/WMS/CMMS interface control sheet
+        - Tool 5 — Supply-chain UAT scenario library
+        - Tool 6 — Go-live cutover gates and opening-balance checklist
+        - Tool 7 — Post-go-live stabilization dashboard
+        - Tool 8 — What-broke log and build retrospective
+        - Tool 9 — Rescue baseline for a stalled implementation
+        - Tool 10 — Version-upgrade impact checklist
+        - The toolkit document itself
+        - A spreadsheet template
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of change?
+      options:
+        - Something is factually wrong
+        - Something is missing
+        - A spreadsheet formula or dropdown does not work
+        - Wording is unclear
+        - A suggestion for a future version
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: What did you find?
+      description: If it is a spreadsheet problem, say which sheet and cell, and what you expected.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you put instead?
+      description: Optional, but a proposed wording usually gets a change made faster.
