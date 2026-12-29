@@ -1,0 +1,25 @@
+{
+  "title": "SMB ERP Reliability Toolkit",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "A free set of ten tools that help a small or mid-sized manufacturer or distributor get an SAP Business One implementation live on scope and keep it working. It covers the points where SMB projects most often fail: readiness, gaps nobody wrote a requirement for, master data, interfaces, testing, cutover, and the first 90 days after go-live. Includes spreadsheet templates for all ten tools and two worked examples.",
+  "creators": [
+    {
+      "name": "Mwavaga, Pascale Khayeri"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "ERP implementation",
+    "SAP Business One",
+    "small and mid-sized manufacturers",
+    "supply chain",
+    "master data",
+    "go-live readiness",
+    "cutover",
+    "user acceptance testing"
+  ]
+}
