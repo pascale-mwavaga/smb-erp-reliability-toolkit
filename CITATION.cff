@@ -18,6 +18,13 @@ authors:
 version: '1.0'
 date-released: '2026-12-08'
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25735530
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25734052
+    description: >-
+      Concept DOI — always resolves to the most recent version of the
+      toolkit. Use this one unless you need to cite version 1.0 exactly.
 repository-code: 'https://github.com/pascale-mwavaga/smb-erp-reliability-toolkit'
 keywords:
   - ERP implementation

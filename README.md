@@ -1,5 +1,7 @@
 # SMB ERP Reliability Toolkit
 
+[![DOI](https://zenodo.org/badge/github/1515759918.svg)](https://doi.org/10.5281/zenodo.25734052)
+
 A free set of ten tools that help a small or mid-sized manufacturer or distributor get an SAP Business One implementation live on scope and keep it working.
 
 It covers the points where SMB projects most often fail: readiness, gaps nobody wrote a requirement for, master data, interfaces, testing, cutover, and the first 90 days after go-live.
@@ -64,7 +66,9 @@ The reasoning behind several of these tools is set out in a four-part case serie
 
 Please credit the toolkit if you use or adapt it:
 
-> Mwavaga, P. K. (2026). *SMB ERP Reliability Toolkit* (Version 1.0). Zenodo.
+> Mwavaga, P. K. (2026). *SMB ERP Reliability Toolkit* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25734052
+
+That DOI always resolves to the most recent version. To cite version 1.0 specifically — for instance if your work was built against it — use `10.5281/zenodo.25735530` instead.
 
 GitHub will also generate a formatted citation from `CITATION.cff` — use the **Cite this repository** button in the sidebar.
 
